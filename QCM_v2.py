@@ -23,8 +23,8 @@ algorithm_globals.random_seed = SEED
 
 
 # Use the existing dataframe
-df_raw = pd.read_csv('/Users/4c/Desktop/GHQ/data/loto7hh_4586_k24.csv')
-# 4548 historical draws of Lotto 7/39 (Serbia)
+df_raw = pd.read_csv('/data/loto7hh_4586_k24.csv')
+# 4568 historical draws of Lotto 7/39 (Serbia)
 
 # v2: granice kao u sortiranoj kombinaciji (pozicija i -> min i+1, max 33+i)
 _MIN_POS = np.array([1, 2, 3, 4, 5, 6, 7], dtype=int)
@@ -147,7 +147,7 @@ print()
 """
 Quantum Committee Machine (QCM) Results:
    Num1  Num2  Num3  Num4  Num5  Num6  Num7
-0    11    12    19    20    25    30    36
+0    11    x    19    y    25    z    36
 
 """
 
